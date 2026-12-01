@@ -11,6 +11,10 @@ uncertainty and provides a tool to account for it.
 **Paper:** [`rewrite/main.pdf`](rewrite/main.pdf). It has not been peer reviewed; see
 [Status and limitations](#status-and-limitations).
 
+**Reproduce Figure 2:** [Open the notebook in Colab](https://colab.research.google.com/github/pavan139/count-lineages/blob/main/notebooks/figure2-coverage.ipynb)
+or [view it on GitHub](notebooks/figure2-coverage.ipynb). It redraws the coverage comparison
+from archived simulations and recomputes the leaderboard family concentration on CPU.
+
 ## What the paper finds
 
 The numbers are the ones in the abstract. Every number in the paper is generated from the
