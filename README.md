@@ -24,9 +24,9 @@ stored result files; [Check the numbers](#check-the-numbers) shows how to regene
 |---|---|
 | How concentrated is a leaderboard panel? | Of 1,151 archived Open LLM Leaderboard entries, 84% can be assigned to a base-model family and 29% belong to one family. By family sizes the panel is as concentrated as about 10 equal families; its 4,497-entry successor, about 15. |
 | Do the usual intervals hold? | In a simulation matched to the archive's family sizes and within-family similarity, nominal 95% intervals for item difficulty cover their target 28 to 37% of the time. Resampling whole families restores 89 to 90%; weighting families equally lowers the variance of difficulty estimates 5.2 to 7.5-fold. |
-| What changes on real responses? | Family-level standard errors of item-rest correlations are 1.4 to 2.0 times the model-level ones, and 16 to 52% of the items a screen flags as significantly negative lose significance. |
+| What changes on actual responses? | Family-level standard errors of item-rest correlations are 1.4 to 2.0 times the model-level ones, and 16 to 52% of the items a screen flags as significantly negative lose significance. |
 | Differential item functioning | On the newer leaderboard, two arbitrary collections of unrelated base models differ on 12 to 41% of items, so claims about named families need a lineage baseline. |
-| Does lineage find label errors better? | No. Against documented label errors (GSM8K-Platinum, MMLU-Redux), lineage-aware scores rank flawed items no better than the usual screen. Lineage changes how much evidence a flag carries, not which items to inspect first. |
+| Does lineage find label errors better? | No. Against documented label errors (GSM8K-Platinum, MMLU-Redux), lineage-aware scores rank flawed items no better than the usual screen. Lineage changes how much evidence a flag carries; it does not change which items to inspect first. |
 
 ## Layout
 
@@ -35,7 +35,7 @@ stored result files; [Check the numbers](#check-the-numbers) shows how to regene
 | `rewrite/` | Paper source and PDF. Every table, figure and in-text number is generated; see `rewrite/README.md`. |
 | `pilot_neff/` | Analysis code and stored result files. `make_tables.py` and `make_figures.py` build the paper's tables and figures from them. |
 | `modelkin/` | Standalone Python tool: family labels for three panels, family bootstrap, panel composition, screening audit. |
-| `evalens_release_package/data/` | Response matrices for the archive and the curated panel, with upstream licences in `evalens_release_package/licenses/`. |
+| `evalens_release_package/data/` | Response matrices for the archive and the curated panel, with upstream licenses in `evalens_release_package/licenses/`. |
 
 ## Quick start
 
@@ -86,7 +86,7 @@ are not stored here:
   15 November 2026 are stored in `pilot_neff/`).
 
 Run the scripts from inside `pilot_neff/`. Several of them are plain scripts that execute on
-import, so run them, do not import them.
+import, so run them directly instead of importing them.
 
 ## Status and limitations
 
@@ -99,8 +99,8 @@ import, so run them, do not import them.
 - Family labels come from Hugging Face metadata retrieved on 15 November 2026. Re-fetching can
   change them if repositories have been edited or deleted since.
 
-## Licence
+## License
 
 Code: MIT (see `LICENSE`). Data: see `evalens_release_package/DATA_SOURCES.md` and the
-licence files next to it; the benchmark question text in `data/cache/` remains under its
-upstream licences.
+license files next to it; the benchmark question text in `data/cache/` remains under its
+upstream licenses.
